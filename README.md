@@ -1,7 +1,7 @@
 # Astro Starter Kit: Basics
 
 ```sh
-pnpm create astro@latest -- --template basics
+pnpm create astro@latest -- --template.md basics
 ```
 
 > 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
